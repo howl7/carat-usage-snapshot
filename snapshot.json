@@ -51,7 +51,7 @@
   },
   "app_build" : null,
   "app_version" : null,
-  "generated_at" : "2026-12-13T23:55:58+08:00",
+  "generated_at" : "2026-12-14T00:02:51+08:00",
   "pricing" : {
     "basis" : "api_equivalent",
     "catalog_schema_version" : 1,
@@ -70,16 +70,16 @@
   "ranges" : [
     {
       "donut_order" : [
-        "claude",
         "codex",
+        "claude",
         "grok"
       ],
-      "end" : "2026-12-13T23:55:58+08:00",
+      "end" : "2026-12-14T00:02:51+08:00",
       "providers" : [
         {
-          "cache_hit_rate" : 0.9808234737554399,
-          "cost_share" : 0.40442929342662925,
-          "cost_usd" : 30.443308899999977,
+          "cache_hit_rate" : 0.997821411949736,
+          "cost_share" : 0.20999471610594742,
+          "cost_usd" : 0.029608100000000002,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
@@ -87,7 +87,7 @@
           "display_name" : "CLAUDE_PRO",
           "five_hour_quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.33935432622830075,
+            "forecast_position" : 0.36229885772864023,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:14:09+08:00",
             "period_start" : "2026-12-13T22:14:09+08:00",
@@ -97,13 +97,13 @@
           },
           "has_details" : true,
           "health" : "HEALTHY",
-          "message_count" : 710,
+          "message_count" : 1,
           "models" : [
             {
-              "cache_hit_rate" : 0.9808234737554399,
-              "cost_usd" : 30.443308899999977,
+              "cache_hit_rate" : 0.997821411949736,
+              "cost_usd" : 0.029608100000000002,
               "display_name" : "SONNET_5_5",
-              "message_count" : 710,
+              "message_count" : 1,
               "model" : "claude-sonnet-5-5",
               "unpriced" : false
             }
@@ -111,7 +111,7 @@
           "provider" : "claude",
           "quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.5948383562698487,
+            "forecast_position" : 0.5955212292311683,
             "is_stale" : false,
             "period_end" : "2026-12-16T20:00:00+08:00",
             "period_start" : "2026-12-09T20:00:00+08:00",
@@ -119,83 +119,59 @@
             "used_percent" : 51,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 146369137,
+          "total_tokens" : 249501,
           "unpriced_model_count" : 0
         },
         {
-          "cache_hit_rate" : 0.9821109275962765,
-          "cost_share" : 0.34893035130145733,
-          "cost_usd" : 26.26564059999997,
+          "cache_hit_rate" : 0.9951815215599012,
+          "cost_share" : 0.7900052838940526,
+          "cost_usd" : 0.1113864,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
           },
           "display_name" : "CODEX_PLUS",
           "five_hour_quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.3721243262224727,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.39506885772281225,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:04:20+08:00",
             "period_start" : "2026-12-13T22:04:20+08:00",
             "plan_name" : "plus",
-            "used_percent" : 57,
+            "used_percent" : 64,
             "used_percent_inferred" : false
           },
           "has_details" : true,
           "health" : "CRITICAL",
-          "message_count" : 1000,
+          "message_count" : 4,
           "models" : [
             {
-              "cache_hit_rate" : 0.9838657594102329,
-              "cost_usd" : 26.25279319999997,
+              "cache_hit_rate" : 0.9951815215599012,
+              "cost_usd" : 0.1113864,
               "display_name" : "GPT-6.2_SOL",
-              "message_count" : 880,
+              "message_count" : 4,
               "model" : "gpt-6.2-sol",
               "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.09190516535749674,
-              "cost_usd" : 0.0128474,
-              "display_name" : "GPT-5.6_LUNA",
-              "message_count" : 1,
-              "model" : "gpt-5.6-luna",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.23251589464123523,
-              "cost_usd" : 0,
-              "display_name" : "AUTO-REVIEW",
-              "message_count" : 1,
-              "model" : "codex-auto-review",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9639574268266476,
-              "cost_usd" : 0,
-              "display_name" : "GPT-6.3_ASTRA",
-              "message_count" : 118,
-              "model" : "gpt-6.3-astra",
-              "unpriced" : true
             }
           ],
           "provider" : "codex",
           "quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.21294847531746777,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.2136313482787874,
             "is_stale" : false,
             "period_end" : "2026-12-19T12:09:27+08:00",
             "period_start" : "2026-12-12T12:09:27+08:00",
             "plan_name" : "plus",
-            "used_percent" : 69,
+            "used_percent" : 70,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 146548798,
-          "unpriced_model_count" : 1
+          "total_tokens" : 604982,
+          "unpriced_model_count" : 0
         },
         {
-          "cache_hit_rate" : 0.9453338255272878,
-          "cost_share" : 0.2466403552719133,
-          "cost_usd" : 18.565788000000005,
+          "cache_hit_rate" : 0,
+          "cost_share" : 0,
+          "cost_usd" : 0,
           "coverage" : {
             "since" : null,
             "state" : "complete"
@@ -204,21 +180,14 @@
           "five_hour_quota" : null,
           "has_details" : false,
           "health" : "HEALTHY",
-          "message_count" : 228,
+          "message_count" : 0,
           "models" : [
-            {
-              "cache_hit_rate" : 0.9453338255272878,
-              "cost_usd" : 18.565788000000005,
-              "display_name" : "GROK_4.7",
-              "message_count" : 228,
-              "model" : "grok-4.7",
-              "unpriced" : false
-            }
+
           ],
           "provider" : "grok",
           "quota" : {
             "captured_at" : "2026-12-13T12:52:34+08:00",
-            "forecast_position" : 0.4584352742590838,
+            "forecast_position" : 0.45911814722040345,
             "is_stale" : false,
             "period_end" : "2026-12-17T18:54:56+08:00",
             "period_start" : "2026-12-10T18:54:56+08:00",
@@ -226,27 +195,27 @@
             "used_percent" : 38,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 27090973,
+          "total_tokens" : 0,
           "unpriced_model_count" : 0
         }
       ],
       "range" : "today",
-      "start" : "2026-12-13T00:00:00+08:00",
-      "total_cost_usd" : 75.27473749999996,
-      "total_messages" : 1938
+      "start" : "2026-12-14T00:00:00+08:00",
+      "total_cost_usd" : 0.1409945,
+      "total_messages" : 5
     },
     {
       "donut_order" : [
+        "codex",
         "claude",
-        "grok",
-        "codex"
+        "grok"
       ],
-      "end" : "2026-12-13T23:55:58+08:00",
+      "end" : "2026-12-14T00:02:51+08:00",
       "providers" : [
         {
-          "cache_hit_rate" : 0.9854525646264326,
-          "cost_share" : 0.6623101592225018,
-          "cost_usd" : 362.63618591,
+          "cache_hit_rate" : 0.997821411949736,
+          "cost_share" : 0.20999471610594742,
+          "cost_usd" : 0.029608100000000002,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
@@ -254,7 +223,7 @@
           "display_name" : "CLAUDE_PRO",
           "five_hour_quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.33935432622830075,
+            "forecast_position" : 0.36229885772864023,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:14:09+08:00",
             "period_start" : "2026-12-13T22:14:09+08:00",
@@ -264,37 +233,21 @@
           },
           "has_details" : true,
           "health" : "HEALTHY",
-          "message_count" : 7344,
+          "message_count" : 1,
           "models" : [
             {
-              "cache_hit_rate" : 0.9856030255552908,
-              "cost_usd" : 167.71969600000003,
-              "display_name" : "OPUS_5_5",
-              "message_count" : 2218,
-              "model" : "claude-opus-5-5",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9856966364237998,
-              "cost_usd" : 194.84959579999997,
+              "cache_hit_rate" : 0.997821411949736,
+              "cost_usd" : 0.029608100000000002,
               "display_name" : "SONNET_5_5",
-              "message_count" : 5122,
+              "message_count" : 1,
               "model" : "claude-sonnet-5-5",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.13535863232625514,
-              "cost_usd" : 0.06689410999999999,
-              "display_name" : "HAIKU_5_5",
-              "message_count" : 4,
-              "model" : "claude-haiku-5-5",
               "unpriced" : false
             }
           ],
           "provider" : "claude",
           "quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.5948383562698487,
+            "forecast_position" : 0.5955212292311683,
             "is_stale" : false,
             "period_end" : "2026-12-16T20:00:00+08:00",
             "period_start" : "2026-12-09T20:00:00+08:00",
@@ -302,107 +255,59 @@
             "used_percent" : 51,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 1487402946,
+          "total_tokens" : 249501,
           "unpriced_model_count" : 0
         },
         {
-          "cache_hit_rate" : 0.9608501526573574,
-          "cost_share" : 0.1333868365078348,
-          "cost_usd" : 73.03359758000005,
+          "cache_hit_rate" : 0.9951815215599012,
+          "cost_share" : 0.7900052838940526,
+          "cost_usd" : 0.1113864,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
           },
           "display_name" : "CODEX_PLUS",
           "five_hour_quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.3721243262224727,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.39506885772281225,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:04:20+08:00",
             "period_start" : "2026-12-13T22:04:20+08:00",
             "plan_name" : "plus",
-            "used_percent" : 57,
+            "used_percent" : 64,
             "used_percent_inferred" : false
           },
           "has_details" : true,
           "health" : "CRITICAL",
-          "message_count" : 3742,
+          "message_count" : 4,
           "models" : [
             {
-              "cache_hit_rate" : 0.9160012700382175,
-              "cost_usd" : 10.782127999999997,
-              "display_name" : "GPT-6.2_ASTRA",
-              "message_count" : 102,
-              "model" : "gpt-6.2-astra",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9785255917304784,
-              "cost_usd" : 53.34252300000005,
+              "cache_hit_rate" : 0.9951815215599012,
+              "cost_usd" : 0.1113864,
               "display_name" : "GPT-6.2_SOL",
-              "message_count" : 1796,
+              "message_count" : 4,
               "model" : "gpt-6.2-sol",
               "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9608212504454898,
-              "cost_usd" : 7.0382542000000035,
-              "display_name" : "GPT-6.1_TERRA",
-              "message_count" : 760,
-              "model" : "gpt-6.1-terra",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.09190516535749674,
-              "cost_usd" : 0.0128474,
-              "display_name" : "GPT-5.6_LUNA",
-              "message_count" : 1,
-              "model" : "gpt-5.6-luna",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9133709289738305,
-              "cost_usd" : 1.8578449800000019,
-              "display_name" : "GPT-6_LUNA",
-              "message_count" : 936,
-              "model" : "gpt-6-luna",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.6432424485733995,
-              "cost_usd" : 0,
-              "display_name" : "AUTO-REVIEW",
-              "message_count" : 28,
-              "model" : "codex-auto-review",
-              "unpriced" : false
-            },
-            {
-              "cache_hit_rate" : 0.9629462843004729,
-              "cost_usd" : 0,
-              "display_name" : "GPT-6.3_ASTRA",
-              "message_count" : 119,
-              "model" : "gpt-6.3-astra",
-              "unpriced" : true
             }
           ],
           "provider" : "codex",
           "quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.21294847531746777,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.2136313482787874,
             "is_stale" : false,
             "period_end" : "2026-12-19T12:09:27+08:00",
             "period_start" : "2026-12-12T12:09:27+08:00",
             "plan_name" : "plus",
-            "used_percent" : 69,
+            "used_percent" : 70,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 431814260,
-          "unpriced_model_count" : 1
+          "total_tokens" : 604982,
+          "unpriced_model_count" : 0
         },
         {
-          "cache_hit_rate" : 0.9411698811378382,
-          "cost_share" : 0.2043030042696633,
-          "cost_usd" : 111.86248799999991,
+          "cache_hit_rate" : 0,
+          "cost_share" : 0,
+          "cost_usd" : 0,
           "coverage" : {
             "since" : null,
             "state" : "complete"
@@ -411,21 +316,14 @@
           "five_hour_quota" : null,
           "has_details" : false,
           "health" : "HEALTHY",
-          "message_count" : 1472,
+          "message_count" : 0,
           "models" : [
-            {
-              "cache_hit_rate" : 0.9411698811378382,
-              "cost_usd" : 111.86248799999991,
-              "display_name" : "GROK_4.7",
-              "message_count" : 1472,
-              "model" : "grok-4.7",
-              "unpriced" : false
-            }
+
           ],
           "provider" : "grok",
           "quota" : {
             "captured_at" : "2026-12-13T12:52:34+08:00",
-            "forecast_position" : 0.4584352742590838,
+            "forecast_position" : 0.45911814722040345,
             "is_stale" : false,
             "period_end" : "2026-12-17T18:54:56+08:00",
             "period_start" : "2026-12-10T18:54:56+08:00",
@@ -433,14 +331,14 @@
             "used_percent" : 38,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 160964714,
+          "total_tokens" : 0,
           "unpriced_model_count" : 0
         }
       ],
       "range" : "week",
-      "start" : "2026-12-07T00:00:00+08:00",
-      "total_cost_usd" : 547.53227149,
-      "total_messages" : 12558
+      "start" : "2026-12-14T00:00:00+08:00",
+      "total_cost_usd" : 0.1409945,
+      "total_messages" : 5
     },
     {
       "donut_order" : [
@@ -448,12 +346,12 @@
         "grok",
         "codex"
       ],
-      "end" : "2026-12-13T23:55:58+08:00",
+      "end" : "2026-12-14T00:02:51+08:00",
       "providers" : [
         {
-          "cache_hit_rate" : 0.9857218397971349,
-          "cost_share" : 0.5984586087012914,
-          "cost_usd" : 697.2420571000014,
+          "cache_hit_rate" : 0.9857228517010967,
+          "cost_share" : 0.5981951476523851,
+          "cost_usd" : 697.2716651999992,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
@@ -461,7 +359,7 @@
           "display_name" : "CLAUDE_PRO",
           "five_hour_quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.33935432622830075,
+            "forecast_position" : 0.36229885772864023,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:14:09+08:00",
             "period_start" : "2026-12-13T22:14:09+08:00",
@@ -471,21 +369,21 @@
           },
           "has_details" : true,
           "health" : "HEALTHY",
-          "message_count" : 14206,
+          "message_count" : 14207,
           "models" : [
             {
               "cache_hit_rate" : 0.9866493046051147,
-              "cost_usd" : 284.5757846000004,
+              "cost_usd" : 284.5757845999994,
               "display_name" : "OPUS_5_5",
               "message_count" : 3671,
               "model" : "claude-opus-5-5",
               "unpriced" : false
             },
             {
-              "cache_hit_rate" : 0.9855874450388715,
-              "cost_usd" : 412.576344300001,
+              "cache_hit_rate" : 0.9855888257876236,
+              "cost_usd" : 412.60595239999986,
               "display_name" : "SONNET_5_5",
-              "message_count" : 10528,
+              "message_count" : 10529,
               "model" : "claude-sonnet-5-5",
               "unpriced" : false
             },
@@ -501,7 +399,7 @@
           "provider" : "claude",
           "quota" : {
             "captured_at" : "2026-12-13T23:53:40+08:00",
-            "forecast_position" : 0.5948383562698487,
+            "forecast_position" : 0.5955212292311683,
             "is_stale" : false,
             "period_end" : "2026-12-16T20:00:00+08:00",
             "period_start" : "2026-12-09T20:00:00+08:00",
@@ -509,31 +407,31 @@
             "used_percent" : 51,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 2989441184,
+          "total_tokens" : 2989690685,
           "unpriced_model_count" : 0
         },
         {
-          "cache_hit_rate" : 0.9610733538506149,
-          "cost_share" : 0.07694388946190761,
-          "cost_usd" : 89.64448834000007,
+          "cache_hit_rate" : 0.961286560633076,
+          "cost_share" : 0.07736402619288228,
+          "cost_usd" : 90.17750074000003,
           "coverage" : {
             "since" : null,
             "state" : "unknown"
           },
           "display_name" : "CODEX_PLUS",
           "five_hour_quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.3721243262224727,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.39506885772281225,
             "is_stale" : false,
             "period_end" : "2026-12-14T03:04:20+08:00",
             "period_start" : "2026-12-13T22:04:20+08:00",
             "plan_name" : "plus",
-            "used_percent" : 57,
+            "used_percent" : 64,
             "used_percent_inferred" : false
           },
           "has_details" : true,
           "health" : "CRITICAL",
-          "message_count" : 4722,
+          "message_count" : 4746,
           "models" : [
             {
               "cache_hit_rate" : 0.9080913286806545,
@@ -544,10 +442,10 @@
               "unpriced" : false
             },
             {
-              "cache_hit_rate" : 0.9792283855201117,
-              "cost_usd" : 66.36107820000005,
+              "cache_hit_rate" : 0.9793849869956733,
+              "cost_usd" : 66.89409060000003,
               "display_name" : "GPT-6.2_SOL",
-              "message_count" : 2289,
+              "message_count" : 2313,
               "model" : "gpt-6.2-sol",
               "unpriced" : false
             },
@@ -594,21 +492,21 @@
           ],
           "provider" : "codex",
           "quota" : {
-            "captured_at" : "2026-12-13T23:55:03+08:00",
-            "forecast_position" : 0.21294847531746777,
+            "captured_at" : "2026-12-14T00:01:26+08:00",
+            "forecast_position" : 0.2136313482787874,
             "is_stale" : false,
             "period_end" : "2026-12-19T12:09:27+08:00",
             "period_start" : "2026-12-12T12:09:27+08:00",
             "plan_name" : "plus",
-            "used_percent" : 69,
+            "used_percent" : 70,
             "used_percent_inferred" : false
           },
-          "total_tokens" : 535724887,
+          "total_tokens" : 539101006,
           "unpriced_model_count" : 1
         },
         {
           "cache_hit_rate" : 0.933938629828842,
-          "cost_share" : 0.32459750183680086,
+          "cost_share" : 0.32444082615473263,
           "cost_usd" : 378.1765799999998,
           "coverage" : {
             "since" : null,
@@ -632,7 +530,7 @@
           "provider" : "grok",
           "quota" : {
             "captured_at" : "2026-12-13T12:52:34+08:00",
-            "forecast_position" : 0.4584352742590838,
+            "forecast_position" : 0.45911814722040345,
             "is_stale" : false,
             "period_end" : "2026-12-17T18:54:56+08:00",
             "period_start" : "2026-12-10T18:54:56+08:00",
@@ -646,12 +544,12 @@
       ],
       "range" : "month",
       "start" : "2026-12-01T00:00:00+08:00",
-      "total_cost_usd" : 1165.0631254400012,
-      "total_messages" : 20702
+      "total_cost_usd" : 1165.625745939999,
+      "total_messages" : 20727
     }
   ],
   "scan" : {
-    "duration_seconds" : 78.85233795642853,
+    "duration_seconds" : 105.72759997844696,
     "provider_failed" : [
 
     ]
